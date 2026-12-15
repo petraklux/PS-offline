@@ -8,7 +8,7 @@ RUN apk add git python3
 
 RUN git clone  --progress --verbose https://gitflic.ru/project/photopea-v2/photopea-v-2.git photopea
 RUN cp -r photopea /run
-RUN python3  Updater.py   --font
+RUN python3  Updater.py   --fonts
 
 EXPOSE 8887
 
